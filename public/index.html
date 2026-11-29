@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LiveCraft: leaderboard</title>
+<meta name="description" content="LiveCraft: a benchmark for long-horizon visual agents in real-time open worlds, built on Minecraft. Screenshots in, keyboard and mouse out, while the world keeps running.">
+<link rel="icon" href="assets/brand/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/brand/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/brand/mark.png">
+<link rel="stylesheet" href="assets/style.css">
+<script>var t;try{t=localStorage.getItem("theme")}catch(e){}document.documentElement.dataset.theme=t||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")</script>
+</head>
+<body>
+<main>
+<section class="hero">
+  <div class="wrap wide">
+    <div class="hero-head">
+      <h1 class="wordmark"><span class="sr-only">LiveCraft</span></h1>
+      <p class="tagline">The world keeps running while the agent thinks.</p>
+      <p class="kicker">A benchmark for long-horizon visual agents in real-time open worlds</p>
+      <div class="cta">
+        <a class="btn primary" href="#leaderboard"><i data-icon="trophy"></i> View the leaderboard</a>
+        <a class="btn" href="tasks.html"><i data-icon="map"></i> Browse the tasks</a>
+        <a class="btn" id="paper" aria-disabled="true"><i data-icon="article"></i> Paper (soon)</a>
+        <a class="btn" id="code"><i data-icon="github"></i> Code</a>
+        <a class="btn" id="dataset"><i data-icon="blocks"></i> Dataset</a>
+      </div>
+    </div>
+    <figure class="mosaic-frame">
+      <div class="mosaic" id="mosaic"></div>
+      <figcaption>
+        <span>The 29 tasks of LiveCraft-Lite: eight survival stages, marked A to H, the continuous ten-hour mainline, and twenty community maps from ten categories, marked by category icons. Every tile plays a recording of an evaluated agent run.</span>
+        <span class="live"><i></i>REAL TIME · 20 ticks/s · tick <b data-tick>0</b></span>
+      </figcaption>
+    </figure>
+    <div class="abstract">
+      <div class="abstract-text">
+        <span class="version"><i></i><span id="updated"></span></span>
+        <p class="lead">LLM agents often work in stable workspaces that stay unchanged while they think, but many real-world tasks require real-time perception and interaction with a changing environment. In LiveCraft's primary Screen-RT setting, agents play Minecraft only through screenshots and keyboard–mouse actions while the world keeps running, and a separate verifier checks their progress directly from the game's world state.</p>
+      </div>
+      <ul class="facts" id="stats">
+        <li><i data-item="crafting_table"></i><span><b data-k="suite">0</b> tasks in LiveCraft-Lite · <b data-k="tasks">0</b> in LiveCraft-Full</span></li>
+        <li><span class="slot" aria-hidden="true"><i data-icon="sliders"></i></span><span><b data-k="settings">0</b> settings</span><span class="trio"><i data-set="screen"></i><i data-set="basic"></i><i data-set="macro"></i></span></li>
+        <li><i data-item="filled_map"></i><span><b data-k="cats">0</b> map categories</span></li>
+        <li><i data-item="ender_eye"></i><span><b data-k="runs">0</b> scored runs</span></li>
+        <li><i data-item="writable_book"></i><span>verified from world state</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<div class="wrap wide">
+<section class="blk" id="leaderboard">
+  <h2 class="h"><i data-icon="trophy"></i>Leaderboard</h2>
+  <p class="sub"><span id="lb-sub"></span> <a href="about.html">How a run is set up and scored <i data-icon="arrow-right"></i></a></p>
+  <div class="controls">
+    <div id="track"></div>
+  </div>
+  <div class="card">
+    <div class="lb-bar">
+      <div id="view"></div>
+      <span class="spacer"></span>
+      <div class="legend">
+        <span><i data-set="screen"></i>Screen</span>
+        <span><i data-set="basic"></i>Basic tools</span>
+        <span><i data-set="macro"></i>Macro tools</span>
+        <span><i data-set="rt"></i><i class="sw"></i>RT, real-time clock</span>
+        <span><i data-set="tb"></i><i class="sw hatch"></i>TB, turn-based clock</span>
+      </div>
+    </div>
+    <div class="table-scroll" id="table-view"><table class="lb" id="lb"><thead></thead><tbody></tbody></table></div>
+    <div class="chart" id="pareto" hidden><div id="scatter"></div></div>
+    <div class="caption" id="lb-caption"></div>
+  </div>
+</section>
+
+<section class="blk" id="findings">
+  <h2 class="h"><i data-icon="lightbulb"></i>What the results show</h2>
+  <p class="sub">The paper evaluates four frontier agent systems built on Claude Code and Codex, one run per task and setting. Current agent systems still have substantial room for improvement in long-horizon visual interaction with real-time open worlds.</p>
+  <div class="findings">
+    <div class="card finding screen"><div class="f-ico"><i data-set="screen"></i></div>
+      <div class="f-num">0 of 29 solved</div><h3>Screen-RT solves no task</h3>
+      <p>Under Screen-RT, no system solves any of the 29 LiveCraft-Lite tasks, and LiveCraft-Lite scores range from 7.3 to 17.0. Claude Opus 5.5 leads with 30.3 on the stages and 10.8 on the Lite maps, out of 100.</p></div>
+    <div class="card finding tb"><div class="f-ico"><i data-set="tb"></i></div>
+      <div class="f-num">10.5 → 5.7</div><h3>Pausing the world lowers deaths, not failures</h3>
+      <p>Pooled over the stage runs, deaths per hour of game time fall from 10.5 to 5.7 when the world pauses between calls; GLM-5.3-flash is the exception. Deaths per run fall from 2.9–27.0 to 0.6–1.1, largely because less game time passes. No Screen agent solves a stage.</p></div>
+    <div class="card finding basic"><div class="f-ico"><i data-set="basic"></i></div>
+      <div class="f-num">1.7–2.7×</div><h3>Basic tools lift real-time scores</h3>
+      <p>Replacing screenshots and keyboard–mouse control with tool calls raises real-time stage means to 1.7–2.7× and Lite-map means to 2.0–3.4× those of Screen-RT. With the world paused as well, each system solves two to five of the eight stages.</p></div>
+    <div class="card finding macro"><div class="f-ico"><i data-set="macro"></i></div>
+      <div class="f-num">80.6–98.9</div><h3>Survival routines gain little on the maps</h3>
+      <p>Macro tools automate the survival progression and raise real-time stage means to 80.6–98.9. On the Lite maps all four systems also score higher with Macro-RT than with Basic-RT, but the gain is small: Claude Opus 5.5 rises from 28.4 to 39.6, the others by less than 4 points.</p></div>
+  </div>
+  <div class="limits"><b>What still holds agents back</b>
+    <span><i data-icon="eye"></i>visual perception and understanding</span>
+    <span><i data-icon="mouse"></i>low-level control</span>
+    <span><i data-icon="compass"></i>long-horizon memory</span>
+    <span><i data-icon="shapes"></i>adapting to unfamiliar task mechanics</span>
+    <span><i data-icon="zap"></i>responding fast to a running world</span></div>
+</section>
+
+<section class="blk" id="per-task">
+  <h2 class="h"><i data-icon="grid-3x3"></i>Per-task scores</h2>
+  <p class="sub">Every task of the selected collection, one column per model. Click a task for its goal and checkpoints.</p>
+  <div class="controls">
+    <label for="m-setting">Setting</label><select class="sel" id="m-setting"></select>
+    <span class="spacer"></span>
+    <div class="heat-scale" id="heat-scale">0 <i class="k0"></i><i class="k1"></i><i class="k2"></i><i class="k3"></i><i class="k4"></i><i class="k5"></i><i class="k6"></i> 100</div>
+  </div>
+  <div class="card matrix-box"><div class="heat matrix" id="matrix"></div></div>
+</section>
+
+<section class="blk" id="news">
+  <h2 class="h"><i data-icon="message-text"></i>News</h2>
+  <ul class="news" id="news-list"></ul>
+</section>
+</div>
+</main>
+<script type="module" src="assets/home.js"></script>
+</body>
+</html>

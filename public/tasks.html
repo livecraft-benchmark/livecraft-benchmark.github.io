@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tasks · LiveCraft</title>
+<meta name="description" content="LiveCraft: a benchmark for long-horizon visual agents in real-time open worlds, built on Minecraft. Screenshots in, keyboard and mouse out, while the world keeps running.">
+<link rel="icon" href="assets/brand/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/brand/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/brand/mark.png">
+<link rel="stylesheet" href="assets/style.css">
+<script>var t;try{t=localStorage.getItem("theme")}catch(e){}document.documentElement.dataset.theme=t||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")</script>
+</head>
+<body>
+<main>
+<section class="page-head">
+  <div class="wrap wide">
+    <div class="eyebrow">Tasks</div>
+    <h1>29 tasks in LiveCraft-Lite, 79 in LiveCraft-Full</h1>
+    <p class="lead">LiveCraft-Lite, the default task set, holds the eight survival stages, the continuous mainline and the 20 Lite maps, two per category. LiveCraft-Full adds the other 50 community maps. Open a task for its goal, its checkpoints and every system's score.</p>
+    <div class="controls">
+      <div id="t-track"></div>
+      <select class="sel" id="t-sort" aria-label="Sort"><option value="default">Default order</option><option value="hard">Hardest first</option><option value="easy">Easiest first</option></select>
+      <span class="spacer"></span>
+      <input class="search" id="t-q" type="search" placeholder="Search tasks or creators" aria-label="Search">
+    </div>
+    <div class="kinds" id="t-kinds" role="group" aria-label="Kind of task"></div>
+    <div class="muted count" id="t-count"></div>
+    <div class="task-grid" id="grid"></div>
+  </div>
+</section>
+</main>
+<dialog id="dlg"><div id="dlg-content"></div></dialog>
+<script type="module" src="assets/tasks.js"></script>
+</body>
+</html>

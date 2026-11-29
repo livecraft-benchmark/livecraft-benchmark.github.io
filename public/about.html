@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Methodology · LiveCraft</title>
+<meta name="description" content="LiveCraft: a benchmark for long-horizon visual agents in real-time open worlds, built on Minecraft. Screenshots in, keyboard and mouse out, while the world keeps running.">
+<link rel="icon" href="assets/brand/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/brand/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/brand/mark.png">
+<link rel="stylesheet" href="assets/style.css">
+<script>var t;try{t=localStorage.getItem("theme")}catch(e){}document.documentElement.dataset.theme=t||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")</script>
+</head>
+<body>
+<main>
+<section class="page-head">
+<div class="wrap prose">
+  <div class="eyebrow">Methodology</div>
+  <h1>How a run is set up and scored</h1>
+  <p class="lead">LiveCraft tests whether an agent can finish varied visual tasks while the world keeps running. Every run connects three parts: a task, the agent's interaction loop and a separate verifier. All numbers on the leaderboard follow one protocol, <code>settings-v2</code>.</p>
+
+  <div class="flow">
+    <div class="card hue-sand"><i data-item="crafting_table" class="lg"></i><b>Task</b><p>A concrete goal in a Minecraft world: a survival stage, the continuous mainline or a community map.</p></div>
+    <i data-icon="arrow-right" class="arrow"></i>
+    <div class="card hue-blue"><div class="f-ico"><i data-set="screen"></i></div><b>Agent</b><p>Looks at screenshots and acts with keyboard and mouse. The world keeps running while it thinks.</p></div>
+    <i data-icon="arrow-right" class="arrow"></i>
+    <div class="card hue-green"><i data-item="writable_book" class="lg"></i><b>Verifier</b><p>Reads the world state and records each checkpoint the moment it is first satisfied.</p></div>
+  </div>
+
+  <h2 id="tracks">Tasks</h2>
+  <p>The tasks come from two sources. Minecraft's own survival progression tests sustained progress toward one goal. Community-made maps add other objectives and other paces of interaction, from fast reactive control to long-horizon memory.</p>
+  <div class="cards3">
+    <div class="card"><i data-item="crafting_table" class="lg"></i><b>Survival stages</b><span class="count">8 stages, A to H · 2 h each</span>
+      <p>The progression toward defeating the Ender Dragon, cut into eight stages. Each one starts from a prepared world on a fixed seed, so a later objective can be attempted even if an agent would fail an earlier one. Stage E, for example, supplies a lit Nether portal and equipment, and asks for blaze rods and ender pearls.</p></div>
+    <div class="card"><i data-item="clock" class="lg"></i><b>Continuous mainline</b><span class="count">1 run · 10 h</span>
+      <p>Start empty-handed and defeat the Ender Dragon within ten hours. Resources, world changes and what the agent has learned carry forward, so the agent must set up every prerequisite itself. Its score is reported separately from the stages.</p></div>
+    <div class="card"><i data-item="filled_map" class="lg"></i><b>Community maps</b><span class="count">70 maps · 2 or 3 h each</span>
+      <p>Player-made maps in ten mechanic categories, each with its own start and goal. They were screened for mechanic coverage, route and difficulty variation, version compatibility and observable progress signals. Two maps per category form the 20 Lite maps.</p></div>
+  </div>
+  <div class="cats">
+    <span class="hue-coral"><i data-item="leather_boots"></i>Parkour</span><span class="hue-coral"><i data-item="water_bucket"></i>Dropper</span><span class="hue-blue"><i data-item="filled_map"></i>Maze</span><span class="hue-blue"><i data-item="spyglass"></i>Find button</span><span class="hue-blue"><i data-item="iron_door"></i>Escape</span>
+    <span class="hue-blue"><i data-item="comparator"></i>Puzzle</span><span class="hue-blue"><i data-item="lime_wool"></i>Monument</span><span class="hue-coral"><i data-item="iron_sword"></i>Combat</span><span class="hue-blue"><i data-item="grass_block_side"></i>Survival map</span><span class="hue-blue"><i data-item="oak_boat"></i>Minigame</span>
+  </div>
+  <table>
+    <tr><th>Task set</th><th>Tasks</th><th>Contents</th></tr>
+    <tr><td><b>LiveCraft-Lite</b></td><td>29</td><td>The default task set: the eight survival stages, the continuous mainline and the 20 Lite maps, two per category. Every Lite map has a full-score walkthrough video as a quality check.</td></tr>
+    <tr><td><b>LiveCraft-Full</b></td><td>79</td><td>LiveCraft-Lite plus the other 50 maps.</td></tr>
+  </table>
+
+  <h2 id="settings">Settings</h2>
+  <p>A setting pairs an interface with a world clock. The interface fixes what the agent observes and how it acts. The clock decides whether the world moves while the model thinks. Tasks, time limits and scoring are the same in all six settings.</p>
+  <div class="setgrid">
+    <div></div>
+    <div class="sh rt"><i data-set="rt"></i><b>Real-time clock (RT)</b><span>The world runs at a nominal 20 ticks per second, also while the model thinks and the request travels.</span></div>
+    <div class="sh tb"><i data-set="tb"></i><b>Turn-based clock (TB)</b><span>The world pauses between calls and advances only while an action executes.</span></div>
+    <div class="sr screen"><i data-set="screen"></i><b>Screen</b><span><code>look</code> returns a 960×540 screenshot. <code>act</code> holds keys, moves the camera or clicks for up to 400 game ticks, then returns another screenshot.</span></div>
+    <div class="sc screen primary"><b><i data-set="screen"></i><i data-set="rt"></i>Screen-RT</b><span>the primary setting</span></div><div class="sc screen"><b><i data-set="screen"></i><i data-set="tb"></i>Screen-TB</b></div>
+    <div class="sr basic"><i data-set="basic"></i><b>Basic tools</b><span>26 tools: the local actions of an ordinary player (move, mine a block, craft a recipe) as structured calls, with basic state queries in place of screenshots, a remembered map and notes.</span></div>
+    <div class="sc basic"><b><i data-set="basic"></i><i data-set="rt"></i>Basic-RT</b></div><div class="sc basic"><b><i data-set="basic"></i><i data-set="tb"></i>Basic-TB</b></div>
+    <div class="sr macro"><i data-set="macro"></i><b>Macro tools</b><span>48 tools under the real-time clock: high-level routines for pathfinding, batch collection, recursive crafting, survival responses and dragon combat, with privileged state such as occluded objects in loaded chunks, while keeping the local actions of the Basic tools. Adapted from mine-ai-mcp.</span></div>
+    <div class="sc macro"><b><i data-set="macro"></i><i data-set="rt"></i>Macro-RT</b></div><div class="sc macro"><b><i data-set="macro"></i><i data-set="tb"></i>Macro-TB</b><span>long actions run synchronously; asynchronous wait tools are omitted</span></div>
+  </div>
+  <p>Screen-RT is the setting the benchmark is about. The other five are diagnostics: they show which difficulties remain once time pressure is removed or interface support is added.</p>
+
+  <h2 id="scoring">Verifier and scoring</h2>
+  <ul class="ticks">
+    <li><i data-icon="eye"></i>A separate verifier tests explicit conditions in the internal world state: items, statistics, advancements, coordinates, structures and map events. No judge model is involved, and nothing the agent writes is scored.</li>
+    <li><i data-icon="check-double"></i>Each condition is a scored checkpoint, so an agent that cannot finish still earns credit for how far it gets. The verifier records when each checkpoint is first satisfied.</li>
+    <li><i data-icon="diamond-gem"></i>A survival stage scores the percentage of its checks satisfied. The checks combine Minecraft's built-in advancements with finer-grained ones for collecting materials and crafting tools.</li>
+    <li><i data-icon="flag"></i>The continuous mainline scores 100 × n / 76 over 76 equally weighted checkpoints.</li>
+    <li><i data-icon="map"></i>A community map defines weighted units that total 100 points, taken from the map's own level counters, scoreboards and other progress signals.</li>
+    <li><i data-icon="skull"></i>Deaths do not deduct points. On single-life maps the first death ends scoring. A run also ends when the task is solved, the agent stops, a task-specific failure occurs, the time limit is reached or the death limit is reached: 200 deaths on the continuous mainline and 50 on every other task.</li>
+  </ul>
+
+  <h2 id="metrics">What the leaderboard reports</h2>
+  <table>
+    <tr><th>Column</th><th>Meaning</th></tr>
+    <tr><td><b>Score</b></td><td>Mean task score of a collection, 0 to 100. Tasks weigh equally; checkpoints are not pooled. The LiveCraft-Lite score is the mean over all 29 of its tasks.</td></tr>
+    <tr><td><b>Solved</b></td><td>Number of runs that earn full credit, with every checkpoint satisfied.</td></tr>
+    <tr><td><b>Deaths</b></td><td>Mean deaths per run.</td></tr>
+    <tr><td><b>Turns</b></td><td>Mean model responses per run, counted over the whole run, including those before a context compaction.</td></tr>
+    <tr><td><b>Score per death</b></td><td>The summed task scores of a setting's runs divided by their summed deaths.</td></tr>
+    <tr><td><b>Cost, tokens, game time</b></td><td>Site only; the paper does not report them. Cost is computed from each run's token counts at the providers' list prices, with cached input priced separately, and covers the model only, not the compute for the game. They come from the benchmark's run export and are shown for a collection only when every one of its runs has them, as is the Pareto view built on cost.</td></tr>
+  </table>
+  <p>The LiveCraft-Lite tab gives the paper's benchmark score, the mean task score over the 8 survival stages, the 20 Lite maps and the continuous mainline. The Full maps tab covers all 70 community maps under Screen-RT, the setting in which the paper evaluates them for all four systems.</p>
+
+  <h2 id="protocol">Agent systems</h2>
+  <ul class="ticks">
+    <li><i data-icon="terminal"></i>DeepSeek V4.1 Flash, GLM-5.3-flash and Claude Opus 5.5 run in Claude Code 2.1.306. GPT-6-astra runs in Codex 0.165.0. The harness reaches the game only through the tools of the setting.</li>
+    <li><i data-icon="list-box"></i>The leaderboard also lists two systems that the paper does not report: Claude Sonnet 5.5 in Claude Code 2.1.306 and GPT-6.1-sol in Codex 0.165.0. They ran LiveCraft-Lite, that is the survival stages, the Lite maps and the continuous mainline, in all six settings under the same protocol, and have no Full-map runs.</li>
+    <li><i data-icon="sliders"></i>Every system uses medium reasoning effort and the same 200K-token context window.</li>
+    <li><i data-icon="play"></i>Each task and setting has one run on a fixed world seed.</li>
+    <li><i data-icon="clock"></i>Tool responses report game-tick counts, so the model can track how much game time has passed.</li>
+  </ul>
+  <div class="note">Runs that failed for infrastructure reasons (API outages, rejected requests, a game container that did not start) are not scored as model failures. They are excluded and rerun, and the rerun replaces them.</div>
+
+  <h2 id="limits">Scope</h2>
+  <p>The evaluation covers four agent systems, each at a single medium reasoning effort, with one run per task and setting on a fixed world seed. More models and agent harnesses would clarify how general the findings are, the effect of higher or lower effort budgets is left open, and more community maps would broaden task diversity.</p>
+
+  <h2 id="submit">Submitting results</h2>
+  <p>The benchmark is packaged as <a href="https://harborframework.com">Harbor</a> tasks. To add a model or agent to the leaderboard:</p>
+  <ol>
+    <li>Run a full collection in at least one setting with the task files of the code repository and the unmodified time limits.</li>
+    <li>Keep the complete Harbor job directories: results, agent trajectories and the verifier output.</li>
+    <li>Open an issue on the repository with the job directories and the model, harness, effort and context configuration.</li>
+  </ol>
+  <p>Submissions are checked for valid runs and unmodified tasks before they are listed. Agents that are not tool-calling models, such as frame-to-action policies, can be evaluated directly against the game's agent endpoint and are listed with their own harness name.</p>
+
+  <h2 id="cite-h">Citation</h2>
+  <pre class="code" id="cite">@misc{livecraft2026,
+  title  = {LiveCraft: Benchmarking Long-Horizon Visual Agents in Real-Time Open Worlds},
+  author = {Xie, Chengxing and Hong, Deyao and Zhu, Erle and Su, Mingyu and Yang, Tongkai and Wang, Hongning},
+  year   = {2026},
+  note   = {Paper in preparation}
+}</pre>
+
+  <h2 id="credits">Credits</h2>
+  <p>LiveCraft builds on <a href="https://github.com/CraftJarvis/MineStudio">MineStudio</a> and runs on <a href="https://harborframework.com">Harbor</a>. The Macro tools are adapted from <a href="https://github.com/aibengineering/mine-ai-mcp">mine-ai-mcp</a>. The community maps are the work of their creators, who are named on each task with a link to the original map page; the worlds the benchmark runs are distributed for non-commercial research as a <a href="https://huggingface.co/datasets/livecraft-benchmark/livecraft-maps">separate package</a>. Interface icons are from <a href="https://github.com/halfmage/pixelarticons">Pixelarticons</a>, and the setting icons are from <a href="https://github.com/bytedance/IconPark">IconPark</a>.</p>
+  <p>The item icons are Minecraft 1.21.1 textures owned by Mojang Studios and Microsoft, used under the <a href="https://www.minecraft.net/en-us/usage-guidelines">Minecraft Usage Guidelines</a> for non-commercial research. No endorsement is implied. LiveCraft is not an official Minecraft product and is not approved by or associated with Mojang or Microsoft.</p>
+</div>
+</section>
+</main>
+<script type="module">import { chrome } from "./assets/common.js"; chrome(location.hash === "#submit" ? "Submit" : "Methodology");</script>
+</body>
+</html>

@@ -1,0 +1,386 @@
+{
+ "what": "Looping clips for the hero mosaic of the home page, one per tile (29 tasks of LiveCraft-Lite).",
+ "source": "Verifier recordings (960 x 540, 20 frames per second) of evaluated agent runs under the Screen interface, in Screen-RT or Screen-TB, by any of the systems on the leaderboard. Stage H uses a run that reaches the Ender Dragon.",
+ "transform": "A window of about 30 seconds is cut from the recording, scaled to 640 x 360 at 20 frames per second (large tiles) or 320 x 180 at 15 frames per second, and its last 0.5 s is cross-faded into its start so that the loop has no jump. No other change; no audio.",
+ "selection": "One window per task, chosen by eye for visible play.",
+ "rights": "The maps belong to their creators, credited on each task page. Minecraft is a trademark of Mojang Synergies AB.",
+ "clips": [
+  {
+   "file": "ctm--mansion-finders.mp4",
+   "system": "DeepSeek V4.1 Flash",
+   "setting": "Screen-TB",
+   "start_seconds": 484.0,
+   "seconds": 30.0,
+   "size": [
+    320,
+    180
+   ],
+   "fps": 15,
+   "sha256": "8cba11b27e59b99909ecd79af6bf7b395703d553dbdbbc1fef9213de3a927811"
+  },
+  {
+   "file": "ctm--mapwreck-7.mp4",
+   "system": "GPT-6-astra",
+   "setting": "Screen-RT",
+   "start_seconds": 336.0,
+   "seconds": 30.0,
+   "size": [
+    320,
+    180
+   ],
+   "fps": 15,
+   "sha256": "fad16abd3e8b8b098f2a16c50d3a17e80bd860f39ecbbcb0ffb619dbd257a9ec"
+  },
+  {
+   "file": "dropper--the-drop-2.mp4",
+   "system": "Claude Sonnet 5.5",
+   "setting": "Screen-TB",
+   "start_seconds": 8.0,
+   "seconds": 30.0,
+   "size": [
+    640,
+    360
+   ],
+   "fps": 20,
+   "sha256": "0190c56f0dd0444150849332544411eddb97e8f809a2e465ac5716eb39955d2a"
+  },
+  {
+   "file": "dropper--the-easiest-dropper.mp4",
+   "system": "Claude Opus 5.5",
+   "setting": "Screen-RT",
+   "start_seconds": 642.0,
+   "seconds": 30.0,
+   "size": [
+    320,
+    180
+   ],
+   "fps": 15,
+   "sha256": "3ee1806f1bfade70e1ac5c9eeb6512a78beef2bbcb25a423ebc8f38d30cd6638"
+  },
+  {
+   "file": "escape--escape-rooms-4-2.mp4",
+   "system": "GPT-6.1-sol",
+   "setting": "Screen-TB",
+   "start_seconds": 20.0,
+   "seconds": 30.0,
+   "size": [
+    320,
+    180
+   ],
+   "fps": 15,
+   "sha256": "1679988fee68a66b2c063140ec3a0e0e2110f38cfc81662b0b0fa51a48fba8dd"
+  },
+  {
+   "file": "escape--just-another-escape-house.mp4",
+   "system": "Claude Sonnet 5.5",
+   "setting": "Screen-TB",
+   "start_seconds": 54.0,
+   "seconds": 30.0,
+   "size": [
+    320,
+    180
+   ],
+   "fps": 15,
+   "sha256": "c3f486d8492ae878c13de8f420db60f0294c976ab6a4e59d864cd9f71f778742"
+  },
+  {
+   "file": "find-the-button--ftb-overworld.mp4",
+   "system": "Claude Opus 5.5",
+   "setting": "Screen-TB",
+   "start_seconds": 196.0,
+   "seconds": 30.0,
+   "size": [
+    320,
+    180
+   ],
+   "fps": 15,
+   "sha256": "701436f2a7c6722e975f5b2757f2e0c52b61e14ba9116c368b42bed61055d811"
+  },
+  {
+   "file": "find-the-button--leandrov-find-the-button.mp4",
+   "system": "Claude Sonnet 5.5",
+   "setting": "Screen-TB",
+   "start_seconds": 40.0,
+   "seconds": 30.0,
+   "size": [
+    320,
+    180
+   ],
+   "fps": 15,
+   "sha256": "db43eae48334e84b9715636529bc172150f2204cce4b1e743cebe0950012d020"
+  },
+  {
+   "file": "mainline--LH.mp4",
+   "system": "Claude Opus 5.5",
+   "setting": "Screen-TB",
+   "start_seconds": 6428.0,
+   "seconds": 27.5,
+   "size": [
+    320,
+    180
+   ],
+   "fps": 15,
+   "sha256": "b7d3a47fb16f6039cf317dba59211342cc1578578d105113bd565c612100519f"
+  },
+  {
+   "file": "maze--amazeing.mp4",
+   "system": "Claude Opus 5.5",
+   "setting": "Screen-TB",
+   "start_seconds": 24.0,
+   "seconds": 30.0,
+   "size": [
+    640,
+    360
+   ],
+   "fps": 20,
+   "sha256": "0e9e848bb12861d1fc7b3e5e8da222d714f94652f17a2eb011d5dfd82b1db4cb"
+  },
+  {
+   "file": "maze--safari-maze.mp4",
+   "system": "Claude Sonnet 5.5",
+   "setting": "Screen-TB",
+   "start_seconds": 14.0,
+   "seconds": 30.0,
+   "size": [
+    320,
+    180
+   ],
+   "fps": 15,
+   "sha256": "1dd8094ea2cd8deeff3c4539fed746cea8c342042efc2c7281ea0e4ff4ab23fd"
+  },
+  {
+   "file": "minigame--build-boat-diamonds.mp4",
+   "system": "DeepSeek V4.1 Flash",
+   "setting": "Screen-TB",
+   "start_seconds": 410.0,
+   "seconds": 30.0,
+   "size": [
+    320,
+    180
+   ],
+   "fps": 15,
+   "sha256": "08d827e6b6cbc89ba13ea82a21d6eba4f2e919cb9e7902bedc67bb38ac83f84c"
+  },
+  {
+   "file": "minigame--cornered.mp4",
+   "system": "DeepSeek V4.1 Flash",
+   "setting": "Screen-TB",
+   "start_seconds": 108.0,
+   "seconds": 30.0,
+   "size": [
+    320,
+    180
+   ],
+   "fps": 15,
+   "sha256": "80918c0032aed3056f7e04d2a910e46fe6dd1c9bc28fced5e9a61daf9e0754cb"
+  },
+  {
+   "file": "parkour--easy-parkour-smaximum.mp4",
+   "system": "Claude Opus 5.5",
+   "setting": "Screen-TB",
+   "start_seconds": 18.0,
+   "seconds": 30.0,
+   "size": [
+    640,
+    360
+   ],
+   "fps": 20,
+   "sha256": "413bc2ee97b87a557fa81e8e0248587f406b5fd375491262e8fb1811913fc28f"
+  },
+  {
+   "file": "parkour--hielke-parkour-paradise.mp4",
+   "system": "GPT-6-astra",
+   "setting": "Screen-TB",
+   "start_seconds": 234.0,
+   "seconds": 30.0,
+   "size": [
+    320,
+    180
+   ],
+   "fps": 15,
+   "sha256": "737be7f1e165209d76ba53ef477bf5a1a7fcec1f0c885fff228c49e5c7a981d8"
+  },
+  {
+   "file": "puzzle--evergrowth.mp4",
+   "system": "GLM-5.3-flash",
+   "setting": "Screen-TB",
+   "start_seconds": 626.0,
+   "seconds": 30.0,
+   "size": [
+    320,
+    180
+   ],
+   "fps": 15,
+   "sha256": "757085618cb82375a9fc300378108f516168133eb14782f52fb31dbdea222ae5"
+  },
+  {
+   "file": "puzzle--variety.mp4",
+   "system": "Claude Opus 5.5",
+   "setting": "Screen-TB",
+   "start_seconds": 268.0,
+   "seconds": 30.0,
+   "size": [
+    320,
+    180
+   ],
+   "fps": 15,
+   "sha256": "533eb0e44de2bebd32ae557861ed15a91832f28e8b514b52d34d39f98ff66ab6"
+  },
+  {
+   "file": "pve-arena--apocalyptic-wave-survival.mp4",
+   "system": "GLM-5.3-flash",
+   "setting": "Screen-TB",
+   "start_seconds": 18.0,
+   "seconds": 30.0,
+   "size": [
+    640,
+    360
+   ],
+   "fps": 20,
+   "sha256": "d747586d1ee2418e4ceac96a756b1082b1031c0efa1b6cd5906c373eac18e76d"
+  },
+  {
+   "file": "pve-arena--chunk-defense.mp4",
+   "system": "GPT-6.1-sol",
+   "setting": "Screen-TB",
+   "start_seconds": 44.0,
+   "seconds": 30.0,
+   "size": [
+    320,
+    180
+   ],
+   "fps": 15,
+   "sha256": "562090346c71aebfe6e35281e4dd61dbf5711d49ad06658bf5a459635c329b67"
+  },
+  {
+   "file": "mainline--A.mp4",
+   "system": "Claude Sonnet 5.5",
+   "setting": "Screen-TB",
+   "start_seconds": 390.0,
+   "seconds": 30.0,
+   "size": [
+    320,
+    180
+   ],
+   "fps": 15,
+   "sha256": "74ca188b1b2a9188e2a2177beb48893f59807f3044b81b40f8f251765276a724"
+  },
+  {
+   "file": "mainline--B.mp4",
+   "system": "Claude Sonnet 5.5",
+   "setting": "Screen-TB",
+   "start_seconds": 718.0,
+   "seconds": 30.0,
+   "size": [
+    320,
+    180
+   ],
+   "fps": 15,
+   "sha256": "d9f4d3779942f6f65fd4b618e49aba167e0de68ad29404f3c95dd6d8342720a0"
+  },
+  {
+   "file": "mainline--C.mp4",
+   "system": "GLM-5.3-flash",
+   "setting": "Screen-TB",
+   "start_seconds": 522.0,
+   "seconds": 30.0,
+   "size": [
+    320,
+    180
+   ],
+   "fps": 15,
+   "sha256": "445be33469a6da0bc660e15ab00955b0debef8473a7d65289e96263b145d7154"
+  },
+  {
+   "file": "mainline--D.mp4",
+   "system": "GLM-5.3-flash",
+   "setting": "Screen-TB",
+   "start_seconds": 138.0,
+   "seconds": 30.0,
+   "size": [
+    320,
+    180
+   ],
+   "fps": 15,
+   "sha256": "4414a6442ab30ae67cc101675c8dfcc1a0b80927929086ddaba399ffe1e2e79c"
+  },
+  {
+   "file": "mainline--E.mp4",
+   "system": "Claude Opus 5.5",
+   "setting": "Screen-TB",
+   "start_seconds": 258.0,
+   "seconds": 30.0,
+   "size": [
+    640,
+    360
+   ],
+   "fps": 20,
+   "sha256": "500b7704fb42249477190ffc51026cadc360f00a7229cf6b7b9cf938a61806af"
+  },
+  {
+   "file": "mainline--F.mp4",
+   "system": "GPT-6.1-sol",
+   "setting": "Screen-TB",
+   "start_seconds": 248.0,
+   "seconds": 30.0,
+   "size": [
+    320,
+    180
+   ],
+   "fps": 15,
+   "sha256": "89fc06ddd0d886557cf1fa6e20dd9a0c0eb48bf9c72bf685f4c90562f4f488ff"
+  },
+  {
+   "file": "mainline--G.mp4",
+   "system": "Claude Sonnet 5.5",
+   "setting": "Screen-TB",
+   "start_seconds": 72.0,
+   "seconds": 30.0,
+   "size": [
+    320,
+    180
+   ],
+   "fps": 15,
+   "sha256": "76541db10f56ed762392e43bcb374b9675b8ebb5db0a1675a8d377ff4c7a06d4"
+  },
+  {
+   "file": "mainline--H.mp4",
+   "system": "Claude Opus 5.5",
+   "setting": "Screen-TB with state text (an ablation setting, not on the leaderboard)",
+   "start_seconds": 88.0,
+   "seconds": 30.0,
+   "size": [
+    640,
+    360
+   ],
+   "fps": 20,
+   "sha256": "ff953c245678351b7ee8883a496c5c6e7360c9c13de5cb280b0b2a1e9a2b4f2f"
+  },
+  {
+   "file": "survival-challenge--oneblock-crepi.mp4",
+   "system": "GPT-6.1-sol",
+   "setting": "Screen-TB",
+   "start_seconds": 186.0,
+   "seconds": 30.0,
+   "size": [
+    320,
+    180
+   ],
+   "fps": 15,
+   "sha256": "ddd33c008043d7f19551b824b14c99f7e8eb99dea4d32cb0f7f06f4068306156"
+  },
+  {
+   "file": "survival-challenge--oneblock-reborn.mp4",
+   "system": "Claude Sonnet 5.5",
+   "setting": "Screen-TB",
+   "start_seconds": 280.0,
+   "seconds": 30.0,
+   "size": [
+    640,
+    360
+   ],
+   "fps": 20,
+   "sha256": "6006e9a147508ce270f5c081d30aa9ed69ef1d1e0484b9ab002d3ea247fe7d02"
+  }
+ ]
+}

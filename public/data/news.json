@@ -1,0 +1,6 @@
+[
+  {"date": "2026-11-16", "title": "Continuous mainline: Basic-TB for all four systems", "text": "One 10-hour run per system with Basic tools and the world paused between tool calls: Claude Opus 5.5 59.2, DeepSeek V4.1 Flash 44.7, GPT-6-astra 43.4, GLM-5.3-flash 39.5. Every system now has a continuous-mainline score in all six settings."},
+  {"date": "2026-11-11", "title": "Full maps: Screen-RT for Claude Opus 5.5 and GPT-6-astra", "text": "Both systems now have Screen-RT scores on all 70 community maps."},
+  {"date": "2026-11-10", "title": "New setting: Basic-TB", "text": "Basic tools with the world paused between tool calls, run for all four systems on the survival stages and the Lite maps."},
+  {"date": "2026-11-09", "title": "LiveCraft-Full is LiveCraft-Lite plus 50 maps", "text": "The Full maps now hold all 70 community maps: the 20 Lite maps and 50 more."}
+]

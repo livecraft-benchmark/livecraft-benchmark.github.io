@@ -1,0 +1,157 @@
+{
+ "what": "Minecraft item and block textures used as category, stage and collection icons, the same ones as in the LiveCraft paper's figures",
+ "source": "Minecraft Java Edition 1.21.1 client jar",
+ "jar_sha256": "499f6897d1837516680f3114072d8106e11c9adcd933fe5cf051b551089b0c99",
+ "owner": "Mojang Studios / Microsoft",
+ "terms": "Minecraft Usage Guidelines (https://www.minecraft.net/en-us/usage-guidelines); used in a non-commercial research figure and on this project page; no endorsement implied",
+ "notice": "NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.",
+ "files": [
+  {
+   "file": "water_bucket.png",
+   "jar_path": "assets/minecraft/textures/item/water_bucket.png",
+   "jar_texture_sha256": "0efb2f243397e7d82a9a9e97b6e8fc39fc6c7972bf86b9b6ed97e7101b79c0a1",
+   "paper_figure_file_sha256": "0d5381feae74388116160ee69a0605f9f5e237f0e08e69381902bab29a3c1626",
+   "change": "first frame if animated; original 16 x 16 size"
+  },
+  {
+   "file": "filled_map.png",
+   "jar_path": "assets/minecraft/textures/item/map.png",
+   "jar_texture_sha256": "22e0f1856b995aa6a3f71525bba330ec31e739506d5565f52c05a0c60f93db42",
+   "paper_figure_file_sha256": "77616576ae891e792e5d4c907aa46c020ac293f57eba28ef1c55631bee0e1eb0",
+   "change": "first frame if animated; original 16 x 16 size"
+  },
+  {
+   "file": "spyglass.png",
+   "jar_path": "assets/minecraft/textures/item/spyglass.png",
+   "jar_texture_sha256": "b09e9b9046db1935cd9c35a2e4e3b7763485ec3effbc5077ebeaec1c28513b43",
+   "paper_figure_file_sha256": "630049fb81ce4434f448c7b16715e006dcae23952ff0cd9fecffbe89ca68a94c",
+   "change": "first frame if animated; original 16 x 16 size"
+  },
+  {
+   "file": "iron_door.png",
+   "jar_path": "assets/minecraft/textures/item/iron_door.png",
+   "jar_texture_sha256": "f8d15cc3eba6a45a56e9b16d36035ba8b84679a95d6994d5b14711b28aad8b03",
+   "paper_figure_file_sha256": "e06110502f0ef66653b9e57dfd74a12a960cc71261d659813f366e02e0fbc70a",
+   "change": "first frame if animated; original 16 x 16 size"
+  },
+  {
+   "file": "comparator.png",
+   "jar_path": "assets/minecraft/textures/item/comparator.png",
+   "jar_texture_sha256": "5451596b2a880a8e37777c2bd9f7080049c4c15b8fed9dca2e9e1acb87522e76",
+   "paper_figure_file_sha256": "d77ecec85024b0ea5bd95f1e762e9e570d95ba418912720d4885cad900adbd1f",
+   "change": "first frame if animated; original 16 x 16 size"
+  },
+  {
+   "file": "lime_wool.png",
+   "jar_path": "assets/minecraft/textures/block/lime_wool.png",
+   "jar_texture_sha256": "859212a0539264adf8a5d15d796fb22eed3a8dcf5fbfa9a22a12ad1ca2ca3240",
+   "paper_figure_file_sha256": "b0e29f2e78cd305656108646b142a9c7c8d0585b2d75f90e71c77a0a9a51f3b9",
+   "change": "first frame if animated; original 16 x 16 size"
+  },
+  {
+   "file": "iron_sword.png",
+   "jar_path": "assets/minecraft/textures/item/iron_sword.png",
+   "jar_texture_sha256": "ed1fa2f83955583e70a19791455d13989e8bd93b1d7240e775a57141022bed6b",
+   "paper_figure_file_sha256": "dc9d74e5de6e4eb6e188f893af196afd16e103370c9f1d36c1721c562b4f55bc",
+   "change": "first frame if animated; original 16 x 16 size"
+  },
+  {
+   "file": "grass_block_side.png",
+   "jar_path": "assets/minecraft/textures/block/grass_block_side.png",
+   "jar_texture_sha256": "ab572ac7ebd373abdeb961de1f3cba0afcd91e1acb700745ece4f719790bae3d",
+   "paper_figure_file_sha256": "536255b74efc0fbd6afbd3ff7c315eb350b21e7280ecae234ea3b3efa1695ead",
+   "change": "first frame if animated; original 16 x 16 size"
+  },
+  {
+   "file": "oak_boat.png",
+   "jar_path": "assets/minecraft/textures/item/oak_boat.png",
+   "jar_texture_sha256": "6f80c4ba265f5fce50c37ee19901dec90001891382d759b51ecf5d6fc9b382ca",
+   "paper_figure_file_sha256": "78a008e1301f9999241c099af3d7af06264e0856ab129b5ebd31e907179a6d24",
+   "change": "first frame if animated; original 16 x 16 size"
+  },
+  {
+   "file": "oak_log.png",
+   "jar_path": "assets/minecraft/textures/block/oak_log.png",
+   "jar_texture_sha256": "060c93128fb65aa350a84e4b6576e616c47d40211bbe537cfe923a81d072e30c",
+   "paper_figure_file_sha256": "1db2dec6c54ffecc8fe1f8a6a44eb5eb474aa1c855163c996b0e54360e8c2252",
+   "change": "first frame if animated; original 16 x 16 size"
+  },
+  {
+   "file": "stone_pickaxe.png",
+   "jar_path": "assets/minecraft/textures/item/stone_pickaxe.png",
+   "jar_texture_sha256": "bc08f9de56c707b3b1aa9993be8a359d3367874c4666ada936f5544535d68d39",
+   "paper_figure_file_sha256": "c649a55d6ef1f9b2aa4b3bc8b667f572ae4f71449a166741676a7da9ff598934",
+   "change": "first frame if animated; original 16 x 16 size"
+  },
+  {
+   "file": "iron_ingot.png",
+   "jar_path": "assets/minecraft/textures/item/iron_ingot.png",
+   "jar_texture_sha256": "4625aa2c32c74bd6796c7ba8e7ee6300db8d2f24fb38c9d9324a63b262a44391",
+   "paper_figure_file_sha256": "fc17479463eeb8d7c53b23914ea0fee4bc1c7c6558473446b886419b314386dc",
+   "change": "first frame if animated; original 16 x 16 size"
+  },
+  {
+   "file": "diamond.png",
+   "jar_path": "assets/minecraft/textures/item/diamond.png",
+   "jar_texture_sha256": "b27b081fde6a794dfb52d37f4ab2a86931ce127323f786a27cea41d2dbe913a2",
+   "paper_figure_file_sha256": "5e499ce0cb396b4699eca02a87841fba5d6570499c97edfc1deb48f7b3cf651f",
+   "change": "first frame if animated; original 16 x 16 size"
+  },
+  {
+   "file": "blaze_rod.png",
+   "jar_path": "assets/minecraft/textures/item/blaze_rod.png",
+   "jar_texture_sha256": "d402755c56b25d84ce73ba1f064252844b2ee9b2f6e3d17566450687a26d9c81",
+   "paper_figure_file_sha256": "d7a2ba9746f54a92a2119742347f41f32f83e60deaba0e5f1f2a7ea62531fdec",
+   "change": "first frame if animated; original 16 x 16 size"
+  },
+  {
+   "file": "ender_eye.png",
+   "jar_path": "assets/minecraft/textures/item/ender_eye.png",
+   "jar_texture_sha256": "cb9003416a29bdd869a494467a01dba3403b221b88fe3e0a0dc41906d5d49afa",
+   "paper_figure_file_sha256": "540acffb6f86de1381b07335729c44dad35e56e9620306fe13ab0c76ff9dadca",
+   "change": "first frame if animated; original 16 x 16 size"
+  },
+  {
+   "file": "end_portal_frame.png",
+   "jar_path": "assets/minecraft/textures/block/end_portal_frame_top.png",
+   "jar_texture_sha256": "c37045c38c98bfcd6a5c093afb3a155598e9b8f4886ed3597f823818922e468d",
+   "paper_figure_file_sha256": "0f4e6dc32d677ec21865e73cac292df9df5f8c1b7d2ae636146c802e252ad00e",
+   "change": "first frame if animated; original 16 x 16 size"
+  },
+  {
+   "file": "clock.png",
+   "jar_path": "assets/minecraft/textures/item/clock_00.png",
+   "jar_texture_sha256": "52652043a299f6d27da9229f1ccadd64e94018e6126c0bb2cbdf283bec114d87",
+   "paper_figure_file_sha256": "be1d9cb6bb062c2020875c7d8a98b55436054075d51407a7aa12272d7f340a31",
+   "change": "first frame if animated; original 16 x 16 size"
+  },
+  {
+   "file": "writable_book.png",
+   "jar_path": "assets/minecraft/textures/item/writable_book.png",
+   "jar_texture_sha256": "181b670aafb03287849957ee882863c3924a2aaa826f3f44ab94bea906c54228",
+   "paper_figure_file_sha256": "8e1eb2f525d6a2cf511ac28d9334341b52a51d8192b92515b298a3f696c2f7d7",
+   "change": "first frame if animated; original 16 x 16 size"
+  },
+  {
+   "file": "leather_boots.png",
+   "jar_path": "assets/minecraft/textures/item/leather_boots.png",
+   "jar_texture_sha256": "d54ca10f90b72004436fd9a6aa8d136a692f89f505056ae47d8395137b46637c",
+   "paper_figure_file_sha256": "978f53d90e2e920762ff9ce47cfcbcb62e71fd353ea285b28d548ba7282fc6f5",
+   "change": "multiplied by #A06540 (default leather colour), then original 16 x 16 size"
+  },
+  {
+   "file": "end_crystal.png",
+   "jar_path": "assets/minecraft/textures/item/end_crystal.png",
+   "jar_texture_sha256": "1a75f035d740b3f4f269bbdddfa4cca59c406a43b6c6212bafadbb26db34afd3",
+   "paper_figure_file_sha256": "f34985010439c666eea704b9c3f5e6bd934ad1eda981e595967484d370bdb324",
+   "change": "original 16 x 16 size"
+  },
+  {
+   "file": "crafting_table.png",
+   "jar_path": "assets/minecraft/textures/block/crafting_table_front.png",
+   "jar_texture_sha256": "16c23b5802c71aa439b9d5a5707d304f1cf84d45a08c146aa4078cd5073067f2",
+   "paper_figure_file_sha256": "a2a48c62f50a80d9d743d715f49d97494393b742a3a70da6cfa7e6e6a0681041",
+   "change": "original 16 x 16 size"
+  }
+ ]
+}
