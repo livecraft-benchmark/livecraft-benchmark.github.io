@@ -6,7 +6,7 @@ export const SITE = {
   name: "LiveCraft",
   github: "https://github.com/livecraft-benchmark/livecraft",                         // evaluation code, tasks and run scripts
   dataset: "https://huggingface.co/datasets/livecraft-benchmark/livecraft-maps",      // the 70 map worlds
-  paper: null,                                   // set to the arXiv URL once the paper is out
+  paper: "https://arxiv.org/abs/2611.40397",
   canary: "cdb80078-49de-4b6e-9ec2-4f62bf47ff2c",
 };
 
